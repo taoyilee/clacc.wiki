@@ -1,0 +1,1 @@
+When a full adder's carry out is fed back to carry in, with a delay element (DFF), it becomes a bit serial adder.
