@@ -3,7 +3,7 @@ Counter 5 to 3 is equivalent to a decoder, counting total number of ones from th
 
 Read following Verilog snippet to quickly understand how it works:
 
-When there is only one input signal is logic **HIGH**, output is unsigned binary 1:
+When there is only one input signal which is logic **HIGH**, the output is unsigned binary 1:
 ```Verilog
 x[4:0] == 5'b00000) ? 3'b000 :
 x[4:0] == 5'b00001) ? 3'b001 :
@@ -12,7 +12,7 @@ x[4:0] == 5'b00100) ? 3'b001 :
 x[4:0] == 5'b01000) ? 3'b001 :
 x[4:0] == 5'b10000) ? 3'b001 :
 ```
-When there are two inputs are logic **HIGH**, output is unsigned binary 2:
+When there are two inputs which are logic **HIGH**, the output is unsigned binary 2:
 ```Verilog
 x[4:0] == 5'b00011) ? 3'b010 :
 x[4:0] == 5'b00110) ? 3'b010 :
