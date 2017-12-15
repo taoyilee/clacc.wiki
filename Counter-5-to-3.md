@@ -25,7 +25,7 @@ x[4:0] == 5'b01001) ? 3'b010 :
 x[4:0] == 5'b10010) ? 3'b010 :
 x[4:0] == 5'b10001) ? 3'b010 :
 ```
-Same thing for three, four and five inputs are HIGH
+Same thing for three, four and five inputs are **HIGH**
 ```Verilog
 x[4:0] == 5'b11100) ? 3'b011 :
 x[4:0] == 5'b11001) ? 3'b011 :
