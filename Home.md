@@ -12,3 +12,8 @@ Welcome to the clacc wiki!
 
 # Architecture overview
 ![Arch](https://github.com/taoyilee/clacc/blob/master/img/architecture.png)
+
+# Design summary
+The design is synthesised under virtual .13um CMOS process
+* [[Area]]:
+* [[Speed]]: 
