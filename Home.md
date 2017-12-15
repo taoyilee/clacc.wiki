@@ -6,5 +6,9 @@ Welcome to the clacc wiki!
 * Bit-serial multiply and add in [[process element]] 
 * Ping pong buffering in [[process element]]
 
+# Supported network shapes
+
+# Memory Mapping
+
 # Architecture overview
 ![Arch](https://github.com/taoyilee/clacc/blob/master/img/architecture.png)
