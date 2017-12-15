@@ -5,3 +5,6 @@ Welcome to the clacc wiki!
 * Network-on-a-chip as on-chip data delievery network
 * Bit-serial multiply and add in PE
 * Ping pong buffering in PE
+
+# Architecture overview
+![Arch](https://github.com/taoyilee/clacc/blob/master/img/architecture.png)
