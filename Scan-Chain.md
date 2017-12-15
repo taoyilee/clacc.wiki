@@ -1,0 +1,1 @@
+Scan chain (SC) is implemented in top-level controls. SC is effectively a long shfit register which serves as control plane signaling above PEs. 
